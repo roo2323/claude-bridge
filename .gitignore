@@ -1,0 +1,11 @@
+config.json
+.venv/
+__pycache__/
+*.pyc
+*.log
+
+# Legacy files (Teams bridge)
+claude_bridge.py
+onedrive_reader.py
+webhook_server.py
+send_request.py
